@@ -1,0 +1,11 @@
+[package]
+name = "eqworld-core"
+version = "0.1.0"
+edition = "2021"
+description = "High-throughput Rust core for eqworld (e-graph proving and algebraic model refutation)"
+
+[dependencies]
+# Future dependencies when activating Rust acceleration:
+# egglog = "0.4"
+# rayon = "1.10"
+# smallvec = "1.13"

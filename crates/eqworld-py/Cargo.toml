@@ -1,0 +1,13 @@
+[package]
+name = "eqworld-py"
+version = "0.1.0"
+edition = "2021"
+description = "PyO3 bindings exposing eqworld-core as eqworld._native"
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+eqworld-core = { path = "../eqworld-core" }
+# pyo3 = { version = "0.23", features = ["extension-module"] }
